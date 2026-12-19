@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01_dual_key_temp",
+    "key": "31314159889668380",
+    "image_file": "images/01_dual_key_temp_31314159889668380.png",
+    "source_relpath": "p3/31/31314159889668380.png",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/01_dual_key_temp_31314159889668380.png`（chart_id: `31314159889668380`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "02_multi_channel_baltic",
+    "key": "10203536643157233",
+    "image_file": "images/02_multi_channel_baltic_10203536643157233.jpg",
+    "source_relpath": "p2/10/10203536643157233.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/02_multi_channel_baltic_10203536643157233.jpg`（chart_id: `10203536643157233`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "03_multipanel_turkish",
+    "key": "9429480461563485",
+    "image_file": "images/03_multipanel_turkish_9429480461563485.jpg",
+    "source_relpath": "p1/94/9429480461563485.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/03_multipanel_turkish_9429480461563485.jpg`（chart_id: `9429480461563485`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "04_mirrored_dual_bar",
+    "key": "141089400803998135",
+    "image_file": "images/04_mirrored_dual_bar_141089400803998135.jpg",
+    "source_relpath": "p3/14/141089400803998135.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/04_mirrored_dual_bar_141089400803998135.jpg`（chart_id: `141089400803998135`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "05_brightness_wind",
+    "key": "12244230212124646",
+    "image_file": "images/05_brightness_wind_12244230212124646.jpg",
+    "source_relpath": "p3/12/12244230212124646.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/05_brightness_wind_12244230212124646.jpg`（chart_id: `12244230212124646`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "06_polar_timeline",
+    "key": "175640454200165965",
+    "image_file": "images/06_polar_timeline_175640454200165965.png",
+    "source_relpath": "p1/17/175640454200165965.png",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/06_polar_timeline_175640454200165965.png`（chart_id: `175640454200165965`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "07_subgraph_nyc",
+    "key": "39265827971843370",
+    "image_file": "images/07_subgraph_nyc_39265827971843370.jpg",
+    "source_relpath": "p3/39/39265827971843370.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/07_subgraph_nyc_39265827971843370.jpg`（chart_id: `39265827971843370`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "08_icon_vs_symbol",
+    "key": "208995238930317029",
+    "image_file": "images/08_icon_vs_symbol_208995238930317029.jpg",
+    "source_relpath": "p2/20/208995238930317029.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/08_icon_vs_symbol_208995238930317029.jpg`（chart_id: `208995238930317029`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "09_compound_italian",
+    "key": "207376757833489837",
+    "image_file": "images/09_compound_italian_207376757833489837.jpg",
+    "source_relpath": "p1/20/207376757833489837.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/09_compound_italian_207376757833489837.jpg`（chart_id: `207376757833489837`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  },
+  {
+    "id": "10_atlas_multikey",
+    "key": "963418545275344938",
+    "image_file": "images/10_atlas_multikey_963418545275344938.jpg",
+    "source_relpath": "p3/96/963418545275344938.jpg",
+    "prompt_file_direct": "01_DIRECT_ANNOTATION_FULL_PROMPT.md",
+    "prompt_file_v47_observation": "00_FULL_PROMPT_V47.md",
+    "user_instruction": "请结合随附的完整提示词（`01_DIRECT_ANNOTATION_FULL_PROMPT.md`），对图片 `images/10_atlas_multikey_963418545275344938.jpg`（chart_id: `963418545275344938`）进行完整图例与视觉编码标注，严格按要求的 JSON 格式输出 `encoding_pairs`。"
+  }
+]
